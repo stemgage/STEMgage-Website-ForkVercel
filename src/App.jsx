@@ -44,7 +44,7 @@ const C = {
 // Vite imports every event photo from the matching folder, keeping galleries easy to update.
 // Videos are intentionally curated: several uploaded originals are hundreds of MB to 1 GB.
 const eventPhotoModules = import.meta.glob(
-  "./images/{spaghetti tower,marshmallow launcher,paper bridge,tinfoil boat,paper marble track,egg drop challenge,paper marble track 2,codebusting,cantilever,grabber,paper marble track 3,target takedown,castle crashers,spinning tops,spaghetti tower_gardens}/*.{jpg,jpeg,JPG,JPEG}",
+  "./images/{spaghetti tower,marshmallow launcher,paper bridge,tinfoil boat,paper marble track,egg drop challenge,paper marble track 2,codebusting,cantilever,grabber,paper marble track 3,target takedown,castle crashers,spinning tops,spaghetti tower_gardens,actual egg drop,paper bridge_gardens}/*.{jpg,jpeg,JPG,JPEG}",
   { eager: true, import: "default", query: "?url" }
 );
 const paperBridgeVideo = new URL("./images/paper bridge/IMG_0130.mp4", import.meta.url).href;
@@ -86,6 +86,8 @@ const pastEventHighlights = [
   { key: "castle-crashers", name: "Castle Crashers", date: "September 27, 2026", location: "Wellington Library", tagline: "Build a castle, then put it to the test against the crasher.", media: eventPhoto("castle crashers", "IMG_1329.JPG"), g1: C.cobalt, g2: C.coral },
   { key: "spinning-tops", name: "Spinning Tops", date: "October 4, 2026", location: "Wellington Library", tagline: "Craft a top engineered to spin longer than everyone else's.", media: eventPhoto("spinning tops", "IMG_1376.JPG"), g1: C.sunny, g2: C.cobalt },
   { key: "spaghetti-two", name: "Spaghetti Tower", date: "October 24, 2026", location: "Palm Beach Gardens Branch Library", tagline: "A second spaghetti tower showdown, this time in the Gardens.", media: eventPhoto("spaghetti tower_gardens", "IMG_1592.jpg"), g1: C.cobalt, g2: C.sprout },
+  { key: "actual-egg-drop", name: "Egg Drop", date: "November 15, 2026", location: "Wellington Library", tagline: "Bubble wrap, popsicle sticks, and one egg that has to survive the fall.", media: eventPhoto("actual egg drop", "IMG_1724.jpg"), g1: C.sunny, g2: C.coral },
+  { key: "bridge-gardens", name: "Paper Bridge", date: "November 21, 2026", location: "Palm Beach Gardens Branch Library", tagline: "Build a paper bridge strong enough to span the gap between two stacks of books.", media: eventPhoto("paper bridge_gardens", "IMG_1864.jpg"), g1: C.sprout, g2: C.cobalt },
 ];
 
 const challenges = [
@@ -109,24 +111,6 @@ const challenges = [
 const events = [
   {
   branch: "Wellington Library",
-  date: "Sun, Nov 15, 2026",
-  time: "2:00 – 3:30 PM",
-  icon: Waypoints,
-  g1: C.sunny,
-  g2: C.sprout,
-  link: "https://pbclibrary.bibliocommons.com/events/6aac4df4129d8e0031f31307"
-},
-{
-  branch: "Palm Beach Gardens Branch Library",
-  date: "Sat, Nov 21, 2026",
-  time: "2:00 – 3:30 PM",
-  icon: Ship,
-  g1: C.sprout,
-  g2: C.cobalt,
-  link: "https://pbclibrary.bibliocommons.com/events/6aa96b416059b704112aa1c9"
-},
-{
-  branch: "Wellington Library",
   date: "Sun, Nov 29, 2026",
   time: "2:00 – 3:30 PM",
   icon: Building2,
@@ -141,6 +125,7 @@ const events = [
     icon: Hammer,
     g1: C.cobalt,
     g2: C.sprout,
+    link: "https://pbclibrary.bibliocommons.com/v2/events/6ad67165ebad2200454673c9"
   },
   {
     branch: "Wellington Library",
@@ -149,6 +134,91 @@ const events = [
     icon: Lightbulb,
     g1: C.sunny,
     g2: C.coral,
+    link: "https://pbclibrary.bibliocommons.com/v2/events/6ad66e21377296003a4d0fdf"
+  },
+  {
+    branch: "Palm Beach Gardens Branch Library",
+    date: "Sat, Dec 12, 2026",
+    time: "2:00 – 3:30 PM",
+    icon: Ship,
+    g1: C.sprout,
+    g2: C.cobalt,
+    link: "https://pbclibrary.bibliocommons.com/v2/events/6ace4dc89d27a00045509cd0"
+  },
+  {
+    branch: "Palm Beach Gardens Branch Library",
+    date: "Sat, Jan 23, 2027",
+    time: "2:00 – 3:30 PM",
+    icon: Rocket,
+    g1: C.coral,
+    g2: C.sunny,
+    link: "https://pbclibrary.bibliocommons.com/v2/events/6af76e7c92dc1500457bb9a7"
+  },
+  {
+    branch: "Wellington Library",
+    date: "Sun, Jan 24, 2027",
+    time: "2:00 – 3:30 PM",
+    icon: Sparkles,
+    g1: C.cobalt,
+    g2: C.sunny,
+    link: "https://pbclibrary.bibliocommons.com/v2/events/6ae3689aebad22004548d1e0"
+  },
+  {
+    branch: "Wellington Library",
+    date: "Sun, Jan 31, 2027",
+    time: "2:00 – 3:30 PM",
+    icon: Star,
+    g1: C.sunny,
+    g2: C.sprout,
+    link: "https://pbclibrary.bibliocommons.com/v2/events/6ae367d7de685359098c6845"
+  },
+  {
+    branch: "Palm Beach Gardens Branch Library",
+    date: "Sat, Feb 20, 2027",
+    time: "2:00 – 3:30 PM",
+    icon: Orbit,
+    g1: C.sprout,
+    g2: C.coral,
+  },
+  {
+    branch: "Wellington Library",
+    date: "Sun, Feb 21, 2027",
+    time: "2:00 – 3:30 PM",
+    icon: Egg,
+    g1: C.coral,
+    g2: C.cobalt,
+  },
+  {
+    branch: "Wellington Library",
+    date: "Sun, Feb 28, 2027",
+    time: "2:00 – 3:30 PM",
+    icon: Waypoints,
+    g1: C.cobalt,
+    g2: C.sprout,
+  },
+  {
+    branch: "Wellington Library",
+    date: "Sun, Apr 25, 2027",
+    time: "2:00 – 3:30 PM",
+    icon: BookOpen,
+    g1: C.sunny,
+    g2: C.cobalt,
+  },
+  {
+    branch: "Wellington Library",
+    date: "Sun, May 16, 2027",
+    time: "2:00 – 3:30 PM",
+    icon: Images,
+    g1: C.sprout,
+    g2: C.sunny,
+  },
+  {
+    branch: "Wellington Library",
+    date: "Sun, May 30, 2027",
+    time: "2:00 – 3:30 PM",
+    icon: Building2,
+    g1: C.coral,
+    g2: C.sprout,
   },
 ];
 
@@ -479,9 +549,9 @@ function Home({ go }) {
       {/* stats */}
       <section className="sg-section sg-stats-band">
         <div className="sg-container sg-stats">
-          <StatBadge value="200+" label="kids served so far" color={C.cobalt} />
+          <StatBadge value="230+" label="kids served so far" color={C.cobalt} />
           <StatBadge value="$0" label="cost to every family" color={C.sprout} />
-          <StatBadge value="12" label="signature build challenges" color={C.sunnyDeep} />
+          <StatBadge value="14" label="signature build challenges" color={C.sunnyDeep} />
           <StatBadge value="2025" label="founded, and just getting started" color={C.coral} />
         </div>
       </section>
@@ -607,7 +677,7 @@ function About() {
         <Reveal delay={80}>
           <h2 className="sg-h3">Where we are headed</h2>
           <p className="sg-body">
-            We have already served more than 200 elementary students at the Wellington Library branch. Now we
+            We have already served more than 230 elementary students at the Wellington Library branch. Now we
             are expanding across Palm Beach County, with events coming to Boca Raton libraries, Parkland
             libraries, Palm Beach Gardens Libraries, and the Boys &amp; Girls Clubs of Palm Beach County. Our goal is to reach the
             communities that need hands-on STEM the most.
@@ -771,6 +841,24 @@ function Impact() {
       accent: C.sprout,
       media: eventPhotos("spaghetti tower_gardens"),
     },
+    {
+      id: "actual-egg-drop",
+      challenge: "Egg Drop",
+      date: "November 15, 2026",
+      location: "Wellington Library",
+      summary: "Builders wrapped their eggs in bubble wrap and popsicle sticks, then put their designs to the real test.",
+      accent: C.coral,
+      media: eventPhotos("actual egg drop"),
+    },
+    {
+      id: "paper-bridge-gardens",
+      challenge: "Paper Bridge",
+      date: "November 21, 2026",
+      location: "Palm Beach Gardens Branch Library",
+      summary: "Students engineered paper bridges strong enough to span the gap between two stacks of books.",
+      accent: C.cobalt,
+      media: eventPhotos("paper bridge_gardens"),
+    },
   ];
   const filtered = pastEvents.filter((event) =>
     `${event.challenge} ${event.location}`.toLowerCase().includes(q.toLowerCase())
@@ -793,7 +881,7 @@ function Impact() {
       <div className="sg-container">
         <Reveal>
           <Eyebrow color={C.coral}>IMPACT</Eyebrow>
-          <h1 className="sg-h2 sg-h2-lg">What 200+ kids have already built.</h1>
+          <h1 className="sg-h2 sg-h2-lg">What 230+ kids have already built.</h1>
           <p className="sg-body sg-measure">
             Every event ends with finished projects, big grins, and a few parents asking when the next one
             is. Pick a challenge to step inside that day&apos;s photo gallery.
