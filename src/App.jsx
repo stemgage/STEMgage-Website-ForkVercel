@@ -110,33 +110,6 @@ const challenges = [
 
 const events = [
   {
-  branch: "Wellington Library",
-  date: "Sun, Nov 29, 2026",
-  time: "2:00 – 3:30 PM",
-  icon: Building2,
-  g1: C.cobalt,
-  g2: C.sprout,
-  link: "https://pbclibrary.bibliocommons.com/events/6abf0e3c1b8d8e0031f3130a"
-},
-{
-    branch: "Wellington Library",
-    date: "Sun, Dec 6, 2026",
-    time: "2:00 – 3:30 PM",
-    icon: Hammer,
-    g1: C.cobalt,
-    g2: C.sprout,
-    link: "https://pbclibrary.bibliocommons.com/v2/events/6ad67165ebad2200454673c9"
-  },
-  {
-    branch: "Wellington Library",
-    date: "Sun, Dec 13, 2026",
-    time: "2:00 – 3:30 PM",
-    icon: Lightbulb,
-    g1: C.sunny,
-    g2: C.coral,
-    link: "https://pbclibrary.bibliocommons.com/v2/events/6ad66e21377296003a4d0fdf"
-  },
-  {
     branch: "Palm Beach Gardens Branch Library",
     date: "Sat, Dec 12, 2026",
     time: "2:00 – 3:30 PM",
@@ -551,7 +524,7 @@ function Home({ go }) {
         <div className="sg-container sg-stats">
           <StatBadge value="230+" label="kids served so far" color={C.cobalt} />
           <StatBadge value="$0" label="cost to every family" color={C.sprout} />
-          <StatBadge value="14" label="signature build challenges" color={C.sunnyDeep} />
+          <StatBadge value="17" label="events hosted so far" color={C.sunnyDeep} />
           <StatBadge value="2025" label="founded, and just getting started" color={C.coral} />
         </div>
       </section>
